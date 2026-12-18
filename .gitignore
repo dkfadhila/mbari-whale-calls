@@ -1,0 +1,5 @@
+*.wav
+*.flac
+tmp/
+__pycache__/
+.env

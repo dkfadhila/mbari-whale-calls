@@ -1,0 +1,13 @@
+boto3
+numpy
+scipy
+pandas
+soundfile
+requests
+matplotlib
+statsmodels
+python-docx
+reportlab
+huggingface_hub
+tensorflow
+tensorflow_hub
