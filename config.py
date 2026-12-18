@@ -22,4 +22,4 @@ CALL_BANDS = {
 NOISE_BAND = (100.0, 300.0)   # ship-noise proxy (relative dB, uncalibrated)
 
 AUTHOR = "Decka Fadhila Tirta"
-AFFILIATION = "Independent researcher"
+AFFILIATION = ""

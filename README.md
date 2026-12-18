@@ -4,7 +4,7 @@ Open pipeline and results: hourly fin whale (20 Hz) and blue whale (B-call band)
 vessel-noise proxy computed from MBARI's open 2 kHz hydrophone archive (AWS Open Data, CC BY 4.0),
 compared with NOAA OISST sea-surface temperature, 2016-2025.
 
-**Author:** Decka Fadhila Tirta (independent researcher)
+**Author:** Decka Fadhila Tirta
 
 ## Headline result (honest summary)
 
@@ -25,7 +25,7 @@ Everything is correlational. The call indices are energy-based proxies, not vali
 | `select_days.py`, `features2k.py`, `sst.py`, `analyze.py`, `make_paper.py` | pipeline, run in this order |
 | `launch.sh`, `run_all.sh` | helper scripts used on the GPU VM |
 | `results/` | feature CSVs, merged daily table, `results.json`, figures |
-| `paper/paper.pdf`, `paper/paper.docx` | the paper (English) |
+| `paper/paper.pdf`, `paper/paper.docx` | the manuscript (English, A4, 10 pages). Written from `results/results.json`; `make_paper.py` only builds a short auto-generated draft |
 
 `humpback16k.py` (Google/NOAA humpback model) was written but **not run** in this release.
 

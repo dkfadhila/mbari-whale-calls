@@ -109,7 +109,7 @@ def make_docx(secs, figs, path):
     from docx.shared import Inches
     d = Document()
     d.add_heading(TITLE, 0)
-    d.add_paragraph(f"{AUTHOR}\n{AFFILIATION}")
+    d.add_paragraph(AUTHOR)
     for h, t in secs:
         d.add_heading(h, 1)
         d.add_paragraph(t)
@@ -126,7 +126,7 @@ def make_pdf(secs, figs, path):
     from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Image
     from reportlab.lib.units import cm
     ss = getSampleStyleSheet()
-    story = [Paragraph(TITLE, ss["Title"]), Paragraph(f"{AUTHOR}<br/>{AFFILIATION}", ss["Normal"]), Spacer(1, 12)]
+    story = [Paragraph(TITLE, ss["Title"]), Paragraph(AUTHOR, ss["Normal"]), Spacer(1, 12)]
     for h, t in secs:
         story += [Paragraph(h, ss["Heading2"]), Paragraph(t.replace("&", "&amp;"), ss["BodyText"])]
         if h.startswith("4.") and figs:
